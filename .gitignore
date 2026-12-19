@@ -1,0 +1,9 @@
+data/
+config.json
+__pycache__/
+*.pem
+license*.txt
+license-pool*.json
+sales-log*
+delivery/.dev.vars
+.wrangler/
